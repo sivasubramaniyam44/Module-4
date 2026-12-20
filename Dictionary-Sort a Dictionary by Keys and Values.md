@@ -30,9 +30,10 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+from collections import OrderedDict dict_data = {'ravi':'10','rajnish':'9','sanjeev':'15','yash':'2','suraj':'32'} sorted_dict = OrderedDict(sorted(dict_data.items())) print(sorted_dict)
 
 ## Sample Output
+<img width="856" height="101" alt="image" src="https://github.com/user-attachments/assets/285e555f-b13b-4878-988f-8f99b92c9fff" />
 
 ## Result
-
+Thus the python program is executed successfully.
