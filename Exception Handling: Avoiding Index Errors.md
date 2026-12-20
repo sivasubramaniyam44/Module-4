@@ -11,8 +11,16 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
 
+n = int(input()) nums = []
+
+for _ in range(n): nums.append(int(input()))
+
+print(nums)
+
+indexno = int(input()) try: print(nums[indexno]) except IndexError: print(f"{indexno} is not accepted")
 ## Output
+<img width="860" height="435" alt="image" src="https://github.com/user-attachments/assets/d4ce4682-3778-48d2-a8e5-77f479ce8038" />
 
 ## Result
+Thus the python program is executed successfully.
